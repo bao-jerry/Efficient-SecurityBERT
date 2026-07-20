@@ -2,7 +2,7 @@
 
 #### Contributors: [Jerry Bao](https://github.com/bao-jerry), [Zahra Sarayloo](https://github.com/zsarayloo)
 
-This project extends [SecurityBERT](https://arxiv.org/abs/2306.14263), a compact transformer model based on BERT for IoT and industrial IoT intrusion detection. Our implementation achieves near-frontier classification accuracy while delivering major performance and efficiency gains over the original SecurityBERT method: overall distribution-corrected accuracy increases from **98.2% to 99.36%**, macro precision from **87% to 95.25%**, and macro recall from **84% to 93.89%** while using **92.85% fewer training samples** and a **74.25% smaller model**.
+This project extends [SecurityBERT](https://arxiv.org/abs/2306.14263), a compact transformer model based on BERT for IoT and industrial IoT intrusion detection. Our implementation achieves near-frontier classification accuracy while delivering major performance and efficiency gains over the original SecurityBERT method: distribution-adjusted accuracy improves from **98.2% to 99.36%**, macro precision from **87% to 95.25%**, and macro recall from **84% to 93.89%** while using **92.85% fewer training samples** and a **74.25% smaller model**.
 
 Our primary novel technical improvement to the original method is **higher-base hash encoding**, which greatly improves information density within fixed context windows without sacrificing cryptographic guarantees. The complete methodology and analysis are available in the [technical report](main_report.pdf).
 
