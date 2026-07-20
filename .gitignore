@@ -1,0 +1,13 @@
+# Local LaTeX source and build files; the compiled report is published at root.
+/report/
+
+# Local editor configuration for rebuilding the ignored report source.
+/.vscode/
+
+# Python and Jupyter-generated files.
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# LaTeX viewer synchronization data generated beside the public PDF.
+*.synctex.gz
