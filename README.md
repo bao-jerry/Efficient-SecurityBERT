@@ -12,7 +12,7 @@ Our primary novel technical improvement to the original method is **higher-base 
 
 IoT and industrial IoT networks need to distinguish normal traffic from a wide range of attacks, often on hardware that cannot support large cloud-scale models. Sending raw network-flow features elsewhere for analysis can also introduce privacy and latency concerns, making accurate local detection especially valuable.
 
-SecurityBERT is a privacy-preserving network-traffic classifier built around a compact BERT encoder. Its Privacy-Preserving Fixed-Length Encoding (PPFLE) hashes network feature-value pairs, byte-level byte-pair encoding converts the hashes into tokens, and the model classifies each flow as normal traffic or one of 14 attack types without receiving the raw feature values.
+SecurityBERT is a privacy-preserving network-traffic classifier built around a compact BERT encoder. Its Privacy-Preserving Fixed-Length Encoding (PPFLE) cryptographically hashes network feature-value pairs, byte-level byte-pair encoding converts the hashes into tokens, and the model classifies each flow as normal traffic or one of 14 attack types without receiving the raw feature values.
 
 At publication, SecurityBERT set a new state of the art for 14-class attack classification on Edge-IIoTset. Its 98.2% accuracy exceeded every traditional machine-learning and deep-learning result in the paper's comparison, including the previous leading CNN-LSTM model at 97.14% and a transformer-based model at 94.55%. In the same comparison, BERT without PPFLE reached only 51.3%, demonstrating that the privacy-preserving encoding pipeline was central to SecurityBERT's performance.
 
