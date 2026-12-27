@@ -1,6 +1,6 @@
 # Base-32 Evaluation Report
 
-This report inventories all graphs, figures, and tables generated after the `## 3. Evaluation & Visualizations` header in [SecurityBERT_base32.ipynb](SecurityBERT_base32.ipynb). The PNG files were extracted from the notebook's saved outputs, so they represent the recorded base-32 experiment without rerunning it.
+This report inventories all graphs, figures, and tables generated after the `## 3. Evaluation & Visualizations` header in [SecurityBERT.ipynb](SecurityBERT.ipynb). The PNG files were extracted from the notebook's saved outputs, so they represent the recorded base-32 experiment without rerunning it.
 
 Unless explicitly identified as support-adjusted, the metrics below use the notebook's native 31,560-sample test distribution.
 

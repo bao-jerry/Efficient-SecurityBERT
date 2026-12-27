@@ -6,7 +6,7 @@ against the figure. The source CSV preserves the paper's original label order
 and values.
 This script validates the transcription, maps the abbreviated paper labels to
 the notebook labels, reorders both axes, and applies the plotting parameters
-used by SecurityBERT_base32.ipynb.
+used by SecurityBERT.ipynb.
 """
 
 from pathlib import Path
@@ -69,7 +69,7 @@ PAPER_TO_NOTEBOOK = {
     "MITM": "MITM",
 }
 
-# This is the exact class_names order recorded in SecurityBERT_base32.ipynb.
+# This is the exact class_names order recorded in SecurityBERT.ipynb.
 NOTEBOOK_LABELS = [
     "Backdoor",
     "DDoS_HTTP",

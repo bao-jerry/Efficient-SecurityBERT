@@ -6,7 +6,7 @@ This project extends [SecurityBERT](https://arxiv.org/abs/2306.14263), a compact
 
 Our primary technical improvement over the original method is **higher-base hash encoding**, which greatly improves information density within fixed context windows without sacrificing cryptographic guarantees. The complete methodology and analysis are available in the [technical report](main_report.pdf).
 
-[Experiment notebook](SecurityBERT_base32/SecurityBERT_base32.ipynb) · [Evaluation details and figures](SecurityBERT_base32/evaluation_report.md)
+[Experiment notebook](code/SecurityBERT.ipynb) · [Evaluation details and figures](code/evaluation_report.md)
 
 ## A Brief Recap of SecurityBERT
 
@@ -52,13 +52,13 @@ Rows are true traffic classes and columns are predicted classes. Each row is nor
   </tr>
   <tr>
     <td width="50%">
-      <a href="SecurityBERT_base32/graph_pngs/original_paper_confusion_matrix.png">
-        <img src="SecurityBERT_base32/graph_pngs/original_paper_confusion_matrix.png" alt="Original SecurityBERT row-normalized confusion matrix" width="640">
+      <a href="code/graph_pngs/original_paper_confusion_matrix.png">
+        <img src="code/graph_pngs/original_paper_confusion_matrix.png" alt="Original SecurityBERT row-normalized confusion matrix" width="640">
       </a>
     </td>
     <td width="50%">
-      <a href="SecurityBERT_base32/graph_pngs/confusion_matrix.png">
-        <img src="SecurityBERT_base32/graph_pngs/confusion_matrix.png" alt="Our implementation's row-normalized confusion matrix" width="640">
+      <a href="code/graph_pngs/confusion_matrix.png">
+        <img src="code/graph_pngs/confusion_matrix.png" alt="Our implementation's row-normalized confusion matrix" width="640">
       </a>
     </td>
   </tr>
@@ -85,7 +85,8 @@ Extract the dataset and locate the file named exactly `ML-EdgeIIoT-dataset.csv`;
 
 ### Google Colab
 
-1. Create `/content/drive/MyDrive/SecurityBERT_base32` in Google Drive.
-2. Place [`SecurityBERT_base32.ipynb`](SecurityBERT_base32/SecurityBERT_base32.ipynb) in that folder.
-3. Upload `ML-EdgeIIoT-dataset.csv` anywhere in Google Drive. The notebook searches for that exact filename recursively.
-4. Open the notebook in Google Colab and run the cells in order.
+1. Upload `ML-EdgeIIoT-dataset.csv` to Google Drive. The notebook searches for this filename recursively and uses the first match.
+2. Open [`SecurityBERT.ipynb`](code/SecurityBERT.ipynb) in [Google Colab](https://colab.research.google.com/github/bao-jerry/Efficient-SecurityBERT/blob/main/code/SecurityBERT.ipynb).
+3. Run the cells in order and grant access to Google Drive when prompted.
+
+The notebook creates `/content/drive/MyDrive/SecurityBERT` and saves the preprocessed data, tokenizer, and model checkpoint there.
